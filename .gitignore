@@ -105,6 +105,10 @@ Thumbs.db
 *.log
 *.tmp
 
+# PDF Folder
+pdf/
+pdfs/
+
 # Generated PDFs from testing
 *_imposed_*.pdf
 
